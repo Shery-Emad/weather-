@@ -1,0 +1,328 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f6;
+    align-items: center;
+    background-image: url('data:image/webp;base64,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');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    background-attachment: fixed;
+   }
+    nav
+{
+ background-color: black;
+ padding: 10px;
+ font-family: Arial, sans-serif;
+ font-size: 16px;
+ font-weight: bold;
+ color: #fff;
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+}
+a
+{
+ text-decoration: none;
+ color: rgb(115, 115, 111);
+ margin: 10px;
+}
+a:hover
+{
+color: #fff;
+}
+.header
+{
+    position: relative;
+   width: 100%;
+    height:100%;
+}
+ img
+{
+   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+  
+}
+
+.header h1
+{
+    position:fixed;
+    top: 10px;
+    color: #fff;
+    font-size: 36px;
+ text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+   z-index: 1001;
+}
+#menu-icon
+{
+    position: fixed;
+    top: 20px;
+    right: 10px;
+    color: #fff;
+    font-size: 36px;
+ text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+.header form
+{
+    margin-top: 250px;
+margin-left: 30%;
+    font-size: 20px;
+}
+input[type="text"]
+{
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 3px 3px #070707;
+}
+button[type="submit"]
+{
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 3px 3px #070707;
+}
+
+.Radar
+{
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: left;
+    border:   solid #fff;
+    border-radius: 10px;
+    border-width: 2px;
+    background-color: #fff;
+    height: 400px;
+    width : 75%;
+    box-shadow: 0 4px 15px rgba(1, 1, 1, 1);
+    
+}
+iframe
+{
+    width: 100%;
+    height: 85%;
+    border: none;
+    border-radius: 10px;
+}
+h2
+{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    left: 10px;
+    top: 0px;
+    color: #110f0f;
+    font-size: 24px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.Radar a
+{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #000;
+    font-size: 16px;
+}
+.Radar a:hover
+{
+    color: #504c4c;
+}
+
+.WeatherConditions
+{
+    position: absolute;
+    top: 1000px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: left;
+    height: 400px;
+    width : 50%;
+}
+.WeatherConditions  a
+{
+    position: relative;
+    top: 10px;
+    left: 40%;
+    color: #000;
+    font-size: 16px;
+    
+}
+.WeatherConditions a:hover
+{
+    color: #504c4c;
+}
+.weatherforecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    width: 85%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+.city-card
+{
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; 
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.2s ease;
+    
+}
+.city-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border-color: #b0c4de;
+}
+.city-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #222;
+    display: inline-block;
+    border-bottom: 2px solid #333; 
+    padding-bottom: 3px;
+}
+
+.city-card p {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #555;
+}
+
+.news h2
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #110f0f;
+    background-color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-bottom: 2px solid #efecec29;
+    padding-bottom: 3px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+.news
+{
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; 
+    border-radius: 12px;
+    padding: 15px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+.news img
+{
+     width: 70px;         
+    height: 70px;     
+    object-fit: cover;  
+    border-radius: 8px;
+    
+}
+.news p
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #110f0f;
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-top: -10px;
+}
+h4
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #110f0f;
+    
+    font-size: 24px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+span
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #696666;
+   
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+tr
+{
+    border-bottom: 1px solid #e0e0e0; 
+    padding: 15px;
+    text-align: left;
+    
+}
+td
+{
+    color: #787676;
+    padding: 90px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+   
+}
+table a {
+   
+    color: #070707;
+    text-decoration: none;
+}
+table a:hover
+{
+    color: rgb(232, 83, 83);
+}
+footer h3 
+{
+    color: #b6b2b2;
+    background-color: #e0e0e0;
+   
+}
+footer
+{
+    background-color: white;
+}
+pre
+{
+    text-align: center;
+}
+footer img
+{   display: inline;
+    border-radius: 50%;
+    height:40px;
+    width: 40px;
+}
+#contact
+{
+   color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #8569e2;
+  padding: 20px 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  margin-left: 5%;
+  margin-top: 10px;
+  background-color: #69b2e2;
+}
+#contact:hover {
+  background-color: #fff;
+  color: #333;
+}
